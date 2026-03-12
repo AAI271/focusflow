@@ -1,0 +1,5 @@
+{
+  "name": "FocusFlow Timer",
+  "description": "A modern, minimal productivity timer with session tracking, statistics, and CSV export.",
+  "requestFramePermissions": []
+}
